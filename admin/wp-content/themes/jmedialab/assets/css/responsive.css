@@ -1,0 +1,75 @@
+@charset"utf-8";
+/*------------------------------------------------
+   Layout
+------------------------------------------------*/
+
+@media screen and (max-width: 480px) {}
+
+@media screen and (min-width: 481px) and (max-width: 800px) {}
+
+@media screen and (min-width: 768px) and (max-width: 1100px) {
+   #head.second .gnav {
+      position: absolute;
+      left: 0;
+      bottom: 1px;
+      width: 100%;
+      top: 318px;
+      z-index: 0;
+  }
+  
+  #contents #container #about {
+      margin: 0px 0px 100px 43px !important;
+  }
+  #contents #container>div {
+      padding: 0px 0px 100px 0px !important;
+  }
+  #head .centerArea {
+          position: absolute;
+          left: 16% !important;
+          top: 44%!important;
+          width: 80%!important;
+          /* height: 94px; */
+          /* margin: -47px 0 0 -110px; */
+         /* margin: -50px 0 0 -110px;*/
+  }
+  
+  #head .centerArea .state {
+      font-size: 48px !important;
+      /* text-align: center; */
+      line-height: 1 !important;
+  }
+  
+  #contents.second {
+      margin: 0px 0 0 0 !important;
+      padding: 0px 0 0 0 !important;
+  }
+  #head .rightHead {
+    position: absolute;
+    right: 0;
+    top: 36px;
+    width: 220px;
+}
+#wrap #head .centerArea .state {
+    margin-top: 21px !important;
+}
+#head .leftHead {
+    padding: 22px 0 0 0;
+}
+
+}
+
+@media screen and (min-width: 1100px) {
+   #head .centerArea .state {
+      font-size: 75px;
+      line-height: 1.2;
+  }
+  #head .centerArea {
+   position: absolute;
+   left: 10%;
+   top: 41%;
+   width: 80%;
+   /* height: 94px; */
+   /* margin: -47px 0 0 -110px; */
+   margin: -50px 0 0 -110px;
+}
+}
